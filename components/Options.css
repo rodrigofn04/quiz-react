@@ -1,0 +1,29 @@
+.option{
+    background-color: #c4c2f3;
+    padding: .5rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    transition: background-color .3s ease;
+}
+
+.option:hover{
+    background-color: #b0aef1;
+}
+
+.option p{
+    color: #592986
+}
+
+#options-container .option p{
+    margin-bottom: 0;
+}
+
+.correct{
+    background-color: #a0e0a0;
+}
+
+.wrong{
+    background-color: #c4c2f3;
+    opacity: .4;
+}
